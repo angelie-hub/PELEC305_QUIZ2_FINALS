@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Success</title>
+
+    <style>
+
+        body{
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background:
+                radial-gradient(circle at top left, #00ff99, transparent 30%),
+                radial-gradient(circle at bottom right, #00ccff, transparent 30%),
+                #0f0f1a;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .success-card{
+            width: 400px;
+            padding: 40px;
+            text-align: center;
+            border-radius: 25px;
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255,255,255,0.15);
+            color: white;
+            box-shadow: 0 0 30px rgba(0,0,0,0.4);
+        }
+
+        h1{
+            font-size: 32px;
+            margin-bottom: 15px;
+            color: #00ff99;
+        }
+
+        p{
+            color: #d8d8d8;
+            margin-bottom: 30px;
+        }
+
+        a{
+            text-decoration: none;
+            padding: 14px 28px;
+            border-radius: 14px;
+            background: linear-gradient(90deg, #00ff99, #00ccff);
+            color: black;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        a:hover{
+            transform: scale(1.05);
+            display: inline-block;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <div class="success-card">
+
+        <h1>SUCCESS</h1>
+
+        <p>Your registration has been submitted.</p>
+
+        <a href="/">
+            Go Back
+        </a>
+
+    </div>
+
+</body>
+</html>

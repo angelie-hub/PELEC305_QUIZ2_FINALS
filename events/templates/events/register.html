@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: 'Segoe UI', sans-serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background:
+                radial-gradient(circle at top left, #ff00cc, transparent 30%),
+                radial-gradient(circle at bottom right, #3333ff, transparent 30%),
+                #0f0f1a;
+            overflow: hidden;
+        }
+
+        .card{
+            width: 420px;
+            padding: 40px;
+            border-radius: 25px;
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255,255,255,0.15);
+            box-shadow: 0 0 30px rgba(0,0,0,0.4);
+            color: white;
+        }
+
+        .title{
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 32px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .subtitle{
+            text-align: center;
+            margin-bottom: 30px;
+            color: #cfcfcf;
+            font-size: 14px;
+        }
+
+        form p{
+            margin-bottom: 18px;
+        }
+
+        label{
+            display: block;
+            margin-bottom: 8px;
+            font-size: 14px;
+            color: #d9d9d9;
+        }
+
+        input{
+            width: 100%;
+            padding: 14px;
+            border: none;
+            outline: none;
+            border-radius: 12px;
+            background: rgba(255,255,255,0.1);
+            color: white;
+            font-size: 15px;
+        }
+
+        input:focus{
+            border: 1px solid #ff00cc;
+            box-shadow: 0 0 10px #ff00cc;
+        }
+
+        button{
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 14px;
+            background: linear-gradient(90deg, #ff00cc, #3333ff);
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover{
+            transform: scale(1.03);
+            opacity: 0.9;
+        }
+
+        .errorlist{
+            list-style: none;
+            color: #ff8080;
+            margin-top: 5px;
+            font-size: 13px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <div class="card">
+
+        <div class="title">
+            Join The Event
+        </div>
+
+        <div class="subtitle">
+            Secure your slot before registration closes
+        </div>
+
+        <form method="POST">
+
+            {% csrf_token %}
+
+            {{ form.as_p }}
+
+            <button type="submit">
+                REGISTER NOW
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
